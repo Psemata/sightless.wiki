@@ -2,8 +2,8 @@
 
 Genre du jeu : jeu d'horreur / plateformer / résolution d'énigmes
 
-- [Valentino Izzo](https://gitlab-etu.ing.he-arc.ch/valentin.izzo)
-- [Bruno Costa](https://gitlab-etu.ing.he-arc.ch/bruno.costa)
-- [Diogo Lopes Da Silva](https://gitlab-etu.ing.he-arc.ch/diogo.lopesdas)
-- [Loïc Frossard](https://gitlab-etu.ing.he-arc.ch/loic.frossard)
-- [Lenny Boegli](https://gitlab-etu.ing.he-arc.ch/lenny.boegli)
+* Bruno Costa, [@bruno.costa](https://gitlab-etu.ing.he-arc.ch/bruno.costa).
+* Diogo Lopes Da Silva, [@diogo.lopesdas](https://gitlab-etu.ing.he-arc.ch/diogo.lopesdas).
+* Valentino Izzo, [@valentin.izzo](https://gitlab-etu.ing.he-arc.ch/valentin.izzo).
+* Lenny Boegli
+* Loïc Frossard
